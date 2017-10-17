@@ -1,4 +1,4 @@
-##redis防并发功能
+#redis防并发功能
 ```javascript
 
 //redis防并发控制  db=redis连接对象 s_num=redis子库编号 key=并发关键字 time=自动删除时间(秒)
